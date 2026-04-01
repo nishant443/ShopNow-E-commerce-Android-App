@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "ShopNow",
+    "slug": "shopnow-ecommerce",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FF3F6C"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FF3F6C"
+      },
+      "package": "com.yourname.shopnow"
+    },
+    "ios": {
+      "bundleIdentifier": "com.yourname.shopnow",
+      "supportsTablet": false
+    }
+  }
+}
